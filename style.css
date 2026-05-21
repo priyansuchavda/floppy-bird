@@ -84,7 +84,7 @@ h1 {
   color: #666;
 }
 
-.back-button {
+.restart-button {
   padding: 0.8rem 2rem;
   font-size: 1rem;
   font-family: 'Press Start 2P', cursive;
@@ -96,11 +96,11 @@ h1 {
   transition: background 0.3s;
 }
 
-.back-button:hover {
+.restart-button:hover {
   background: #4dcc5f;
 }
 
-.back-button:active {
+.restart-button:active {
   transform: scale(0.95);
 }
 
@@ -139,7 +139,7 @@ h1 {
     font-size: 1rem;
   }
 
-  .back-button {
+  .restart-button {
     padding: 0.6rem 1.5rem;
     font-size: 0.8rem;
   }
