@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Floppy Bird</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Floppy Bird</h1>
+    <div class="score-container">
+      <div id="currentScore"></div>
+    </div>
+  </header>
+
+  <canvas id="canvas"></canvas>
+
+  <div id="gameOverScreen" class="game-over-screen hidden">
+    <div class="game-over-content">
+      <h2>Game over</h2>
+      <p id="finalScore">Score: 0</p>
+      <button id="backButton" class="back-button">Back</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
